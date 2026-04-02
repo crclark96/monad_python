@@ -49,3 +49,11 @@ def knight_moves(coords: Coordinates, n: int, move_fn=knight_move) -> list[Coord
 
 def knight_how_far(start: Coordinates, end: Coordinates, move_fn=knight_move) -> int:
     pass
+
+
+if __name__ == "__main__":
+    c0 = Coordinates("A1")  # coordinates can be initialized using typical algebraic notation
+    c1 = Coordinates(2, 2)  # coordinates can also be initialized using column, row integer pairs
+
+    print(f"available spaces from the corner ({c0}): {knight_move(c0)}")
+    print(f"available spaces from the knight's weak square ({c1}): {knight_move(c1)}")
