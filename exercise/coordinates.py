@@ -1,4 +1,4 @@
-from list import bind
+from list import bind  # hint
 
 class Coordinates:
     column: int
@@ -45,14 +45,7 @@ def knight_move(coords: Coordinates) -> list[Coordinates]:
 
 
 def knight_moves(coords: Coordinates, n: int, move_fn=knight_move) -> list[Coordinates]:
-    if n == 1:
-        return move_fn(coords)
-    return bind(move_fn, knight_moves(coords, n - 1, move_fn))
+    pass
 
 def knight_how_far(start: Coordinates, end: Coordinates, move_fn=knight_move) -> int:
-    res = [start]
-    cnt = 0
-    while end not in res:
-        cnt += 1
-        res = bind(move_fn, res)
-    return cnt
+    pass
